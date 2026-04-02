@@ -1,0 +1,5 @@
+{
+  "name": "Jumosol Production App",
+  "description": "Control de producción, trazabilidad, indicadores y costes para Jumosol.",
+  "requestFramePermissions": []
+}
